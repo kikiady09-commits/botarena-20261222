@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BotArena — replayable sealed-bid duels</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true"><span></span><span></span></div>
+      <div>
+        <h1>BOT<span>ARENA</span></h1>
+        <p>Sealed-bid delivery duels · deterministic · replayable</p>
+      </div>
+    </div>
+    <nav class="tabs" aria-label="Screens">
+      <button data-screen="arena" class="tab is-on">1 · Arena</button>
+      <button data-screen="replay" class="tab">2 · Replay</button>
+      <button data-screen="league" class="tab">3 · Leaderboard</button>
+      <button data-screen="compare" class="tab">4 · Versions</button>
+      <button data-screen="developer" class="tab">5 · Developer</button>
+    </nav>
+  </header>
+  <main id="screen" aria-live="polite"></main>
+  <footer class="rules-strip">
+    <strong>Rules:</strong> 30 orders · 1–5 units · ceiling 8–28 · cost 3/unit ·
+    24 capacity per bot per leg · lowest valid bid wins · equal bids → Seat 1 ·
+    same orders replayed with seats swapped · higher total wins.
+  </footer>
+</div>
+<script type="module" src="src/app.js"></script>
+</body>
+</html>
